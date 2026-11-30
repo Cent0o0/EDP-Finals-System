@@ -38,7 +38,6 @@ namespace Barangay_E_Service_System
             Controls.Add(pnlContent);
             Name = "MainForm";
             StartPosition = FormStartPosition.CenterScreen;
-            WindowState = FormWindowState.Normal;
             ResumeLayout(false);
             // Designer-generated control setup
         }
